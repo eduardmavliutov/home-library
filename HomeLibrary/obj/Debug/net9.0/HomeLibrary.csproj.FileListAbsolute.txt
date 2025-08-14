@@ -1,0 +1,15 @@
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/bin/Debug/net9.0/HomeLibrary
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/bin/Debug/net9.0/HomeLibrary.deps.json
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/bin/Debug/net9.0/HomeLibrary.runtimeconfig.json
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/bin/Debug/net9.0/HomeLibrary.dll
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/bin/Debug/net9.0/HomeLibrary.pdb
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/obj/Debug/net9.0/HomeLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/obj/Debug/net9.0/HomeLibrary.AssemblyInfoInputs.cache
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/obj/Debug/net9.0/HomeLibrary.AssemblyInfo.cs
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/obj/Debug/net9.0/HomeLibrary.csproj.CoreCompileInputs.cache
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/obj/Debug/net9.0/HomeLibrary.sourcelink.json
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/obj/Debug/net9.0/HomeLibrary.dll
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/obj/Debug/net9.0/refint/HomeLibrary.dll
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/obj/Debug/net9.0/HomeLibrary.pdb
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/obj/Debug/net9.0/HomeLibrary.genruntimeconfig.cache
+/Users/mavliutov.eduard/Documents/Sharp/Git/home-library/HomeLibrary/obj/Debug/net9.0/ref/HomeLibrary.dll
